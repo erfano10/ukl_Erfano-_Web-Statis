@@ -1,0 +1,206 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fafbfc;
+    color: #2c3e50;
+}
+
+.navbar {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.brand {
+    font-size: 22px;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+.brand span {
+    color: #dc3545; 
+}
+.menu a {
+    text-decoration: none;
+    color: #616e7c;
+    font-size: 14px;
+    font-weight: 500;
+    margin: 0 8px;
+    transition: color 0.3s;
+}
+.menu a:hover {
+    color: #dc3545;
+}
+
+.hero {
+    padding: 50px 20px;
+    background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+    text-align: center;
+}
+.hero-text h1 {
+    font-size: 32px;
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+.slogan {
+    font-size: 16px;
+    color: #dc3545;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.deskripsi {
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+.btn-utama {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: #dc3545;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.2);
+    transition: transform 0.3s, background-color 0.3s;
+}
+.btn-utama:hover {
+    background-color: #bd2130;
+    transform: translateY(-2px);
+}
+.hero-visual {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+.lingkaran-hiasan {
+    width: 220px;
+    height: 220px;
+    background: linear-gradient(45deg, #dc3545, #f46b45);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(220, 53, 69, 0.15);
+}
+
+/* Layanan & Kartu */
+.layanan-container {
+    padding: 60px 20px;
+}
+.judul-section {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 35px;
+    position: relative;
+}
+.grid-layanan {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.kartu {
+    background-color: #fff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border: 1px solid #f1f5f9;
+    transition: transform 0.3s;
+}
+.kartu:hover {
+    transform: translateY(-5px);
+}
+.ikon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+.kartu h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #1f2937;
+}
+.kartu p {
+    font-size: 13.5px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+
+.hak-cipta {
+    background-color: #1f2937;
+    color: #9ca3af;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+
+
+@media (min-width: 768px) {
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 40px;
+    }
+    .brand {
+        margin-bottom: 0;
+    }
+    
+    .grid-layanan {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .kartu {
+        flex: 1 1 calc(50% - 20px); /* 2 Kolom berdampingan */
+    }
+}
+
+
+
+@media (min-width: 1024px) {
+    .hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 80px 100px;
+        text-align: left;
+    }
+    .hero-text {
+        flex: 1;
+        padding-right: 50px;
+    }
+    .hero-text h1 {
+        font-size: 45px;
+    }
+    .hero-visual {
+        flex: 1;
+        margin-top: 0;
+        justify-content: flex-end;
+    }
+    .lingkaran-hiasan {
+        width: 320px;
+        height: 320px;
+    }
+    
+   
+    .kartu {
+        flex: 1; 
+    }
+}
